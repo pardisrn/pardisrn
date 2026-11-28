@@ -18,8 +18,9 @@ real-world decision-making problems.
 - Data Analytics & Business Analytics
 - Operations Research & Optimization
 - Applied Economics & Econometrics
+- - Supply Chain Analytics
 - Corporate Finance & Financial Data Analysis
-- Supply Chain Analytics
+
 
 ## 🎓 Education
 
